@@ -1,4 +1,4 @@
-The win32-file-security gem is a Ruby library that both adds new methods to the core File class for Ruby, and replaces certain methods that are unimplemented on Microsoft Windows.
+The win32-file-security gem is a Ruby library that both adds new methods to the core File class for Ruby, and replaces certain methods that are unimplemented (or poorly implemented) on Microsoft Windows.
 
 As the name implies, this gem will only work on Windows, and then only on Windows 7 or Windows 2008 Server, or later. Earlier versions of Windows, including Windows XP and Windows 2003 Server, are not supported. Generally speaking, once Microsoft drops support for an operating system, then so do I.
 
